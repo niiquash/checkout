@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Checkout Page</title>
+    <link rel="stylesheet" href="styles/checkout.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <section class="main-container">
+      <div class="page-heading-container">
+        <h3>Checkout</h3>
+        <span>3 ITEMS</span>
+      </div>
+      <div class="checkout-container">
+        <div class="checkout-product-summary">
+          <div class="product-list">
+            <div class="product-details">
+              <div class="product-image-container">
+                <img src="images/iPhone.jpg" class="product-image" />
+              </div>
+              <div class="product-name-design-price-amount-container">
+                <div class="product-name-design-price-container">
+                  <div class="product-name-design-container">
+                    <div class="product-name">iPhone 12 Pro</div>
+                    <div class="product-design">Golden</div>
+                  </div>
+                  <div class="product-price">$999.00</div>
+                </div>
+                <div class="product-amount-close-container">
+                  <span class="product-amount">x 1</span>
+                  <img src="images/close.svg" class="close-icon" />
+                </div>
+              </div>
+              <div class="product-pricing-amount-container"></div>
+            </div>
+
+            <div class="product-details">
+              <div class="product-image-container">
+                <img src="images/watch.avif" class="product-image" />
+              </div>
+              <div class="product-name-design-price-amount-container">
+                <div class="product-name-design-price-container">
+                  <div class="product-name-design-container">
+                    <div class="product-name">Apple Watch</div>
+                    <div class="product-design">Blue</div>
+                  </div>
+                  <div class="product-price">$399.00</div>
+                </div>
+                <div class="product-amount-close-container">
+                  <span class="product-amount">x 1</span>
+                  <img src="images/close.svg" class="close-icon" />
+                </div>
+              </div>
+              <div class="product-pricing-amount-container"></div>
+            </div>
+          </div>
+
+          <div class="product-details">
+            <div class="product-image-container">
+              <img src="images/iMac.jpg" class="product-image" />
+            </div>
+            <div class="product-name-design-price-amount-container">
+              <div class="product-name-design-price-container">
+                <div class="product-name-design-container">
+                  <div class="product-name">iMac</div>
+                  <div class="product-design">Green</div>
+                </div>
+                <div class="product-price">$999.00</div>
+              </div>
+              <div class="product-amount-close-container">
+                <span class="product-amount">x 1</span>
+
+                <img src="images/close.svg" class="close-icon" />
+              </div>
+            </div>
+            <div class="product-pricing-amount-container"></div>
+          </div>
+          <div class="section-div"></div>
+          <div class="price-summary">
+            <div class="coupon-button-container">
+              <input type="text" placeholder="Enter coupon code" />
+              <button>Apply Coupon</button>
+            </div>
+            <div class="price-text-amount-container">
+              <div class="price-text-amount">
+                <span>Sub total</span><span>$2597.00</span>
+              </div>
+              <div class="price-text-amount">
+                <span>Tax</span><span>$623.28</span>
+              </div>
+              <div class="price-text-amount">
+                <span>Total</span><span>$3220.28</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="checkout-contact-info">
+          <h4 class="contact-heading">Contact Information</h4>
+          <div class="name-container">
+            <label for="firstLastName">First & Last name</label>
+            <input
+              type="text"
+              id="firstLastName"
+              placeholder="Enter first & last name"
+            />
+          </div>
+          <div class="email-container">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="Enter email address" />
+          </div>
+          <div class="country-postal-code-container">
+            <div class="country-container">
+              <label for="country">Country</label>
+              <select id="country">
+                <option value="USA">USA</option>
+                <option value="Mexico">Mexico</option>
+                <option value="Canada">Canada</option>
+              </select>
+            </div>
+            <div class="postal-code-container">
+              <label for="postalCode">Postal Code</label>
+              <input id="postalCode" type="number" placeholder="00270" />
+            </div>
+          </div>
+          <button class="continue-button">Continue</button>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
